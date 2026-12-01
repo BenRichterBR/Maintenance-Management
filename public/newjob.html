@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Add new Job</title>
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><button><a href="./index.html">Dashboard</a></button></li>
+                    <li><button><a href="./newjob.html">Add new job</a></button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <hr>
+        
+        <div id="job-adder">
+            <h1>Add new job</h1>
+
+            <form id='new-job-form'>
+                <div class='form-control'>
+                    <label htmlFor='title'>Title</label>
+                    <input
+                        id='title'
+                        name='title'
+                        type='text'
+                        placeholder='title'
+                        required
+                    />
+                </div>
+
+                <div  class="form-control">
+                    <label htmlFor='description'>Description</label>
+                    <input
+                        id='description'
+                        name='description'
+                        type='text'
+                        placeholder='description'
+                        required
+                    />
+                </div>
+                
+                <div  class="form-control">
+                    <label htmlFor='location'>Location</label>
+                    <input
+                        id='location'
+                        name='location'
+                        type='text'
+                        placeholder='location'
+                        required
+                    />
+                </div>
+
+                <div  class="form-control">
+                    <input
+                        type='radio'
+                        id='priority'
+                        name='priority'
+                        value='1'
+                    />
+                    <label htmlFor='priority'>1 (high)</label>
+                    <input
+                        type='radio'
+                        id='priority'
+                        name='priority'
+                        value='2'
+                    />
+                    <label htmlFor='priority'>2 (medium)</label>
+                    <input
+                        type='radio'
+                        id='priority'
+                        name='priority'
+                        value='3'
+                    />
+                    <label htmlFor='priority'>3 (low)</label>
+                </div>
+
+                <button id="submit-btn" type='submit'>Submit</button>
+            </form>
+        </div>
+        
+
+        <script src="./jobscript.js"></script>
+
+    </body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <style>
+            .dropdown {
+                position: relative;
+            }
+
+            .dropdown-content {
+                display: none;
+                position: absolute;
+            }
+
+            .dropdown:hover .dropdown-content {
+                display: block;
+            }
+        </style>
+
+        <title>Dashboard</title>
+    </head>
+
+    <body onload="displayJobsFN()">
+        <header>
+            <nav>
+                <ul>
+                    <li><button><a href="./index.hmtl">Dashboard</a></button></li>
+                    <li><button><a href="./newjob.html">Add new job</a></button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <hr>
+
+        <h1>Dashboard</h1>
+
+        <div class="dropdown">
+            <button class="dropbtn">Filter by Status</button>
+            <div class="dropdown-content">
+                <button id="submitted-status-only">Submitted</button>
+                <button id="in-progress-status-only">In Progress</button>
+                <button id="completed-status-only">Completed</button>
+            </div>
+        </div>
+
+        <br>
+        <p></p>
+
+        <div class="dropdown">
+            <button id="batch-updater" class="dropbtn">Batch Updater</button>
+            <div class="dropdown-content">
+                <button id="batch-update-in-progress">In Progress</button>
+                <button id="batch-update-completed">Completed</button>
+            </div>
+        </div>
+
+        <br>
+
+        <hr>
+
+        <div>
+            <h2>Current jobs</h2>
+            <ol id="job-list"></ol>
+        </div>
+
+        <div id="edit-form" style="display: none;">
+            <h4 id="edit-form-title">Edit job</h4>
+            <form>
+                <div class='form-control'>
+                    <label htmlFor='title'>Title</label>
+                    <input
+                        id='title'
+                        name='title'
+                        type='text'
+                        placeholder='title'
+                        required
+                    />
+                </div>
+
+                <div  class="form-control">
+                    <label htmlFor='description'>Description</label>
+                    <input
+                        id='description'
+                        name='description'
+                        type='text'
+                        placeholder='description'
+                        required
+                    />
+                </div>
+                
+                <div  class="form-control">
+                    <label htmlFor='location'>Location</label>
+                    <input
+                        id='location'
+                        name='location'
+                        type='text'
+                        placeholder='location'
+                        required
+                    />
+                </div>
+
+                <div style="display: none;" id="secretJobID"></div>
+
+                <button id="submit-btn" type='submit'>Submit</button>
+            </form>
+            </form>
+        </div>
+
+        <script src="./mainscript.js"></script>
+    </body>
+
+</html>
